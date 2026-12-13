@@ -1,0 +1,16 @@
+# personal data, exports, runner, logs: never commit
+private/
+
+# outputs when running in the repo root
+/*.png
+/plots/
+
+# python / tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/

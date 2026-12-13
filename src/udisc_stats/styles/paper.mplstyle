@@ -1,0 +1,34 @@
+axes.axisbelow: True
+axes.edgecolor: .8
+axes.facecolor: white
+axes.grid: True
+axes.labelcolor: .15
+axes.linewidth: 1.0
+figure.facecolor: white
+grid.color: .8
+grid.linestyle: -
+image.cmap: Greys
+legend.frameon: True
+legend.numpoints: 1
+legend.scatterpoints: 1
+lines.solid_capstyle: round
+text.color: .15
+xtick.color: .15
+xtick.direction: out
+xtick.major.size: 0.0
+xtick.minor.size: 0.0
+ytick.color: .15
+ytick.direction: out
+ytick.major.size: 0.0
+ytick.minor.size: 0.0
+
+savefig.dpi    : 300
+axes.titlesize : 18
+axes.labelsize : 15
+lines.linewidth : 2
+lines.markersize : 8
+legend.fontsize : 10
+xtick.labelsize : 12
+ytick.labelsize : 12
+axes.prop_cycle    : cycler('color', ['0173b2','de8f05', '029e73', 'd55e00', 'cc78bc', 'ca9161','fbafe4','949494','ece133','56b4e9'])
+# axes.prop_cycle    : cycler('color', ['5A0F14','FFB612', '66BA48', '01689B', 'C50D29', '44E5E7','DC602C','73391A','8fcae7','AF4D98'])

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "udisc-stats"
+version = "0.1.0"
+description = "Plots and statistics from a UDisc disc golf scorecard export"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "CC-BY-NC-SA-4.0"
+license-files = ["LICENSE"]
+dependencies = [
+    "matplotlib>=3.6",
+    "numpy>=1.23",
+    "pandas>=2.0",
+    "svgpath2mpl>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+udisc-stats = "udisc_stats.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+udisc_stats = ["styles/*.mplstyle"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["private"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
